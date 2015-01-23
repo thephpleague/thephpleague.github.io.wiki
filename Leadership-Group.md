@@ -25,7 +25,7 @@ If the maintainer of a package decides for any reason that they no longer want t
 
 ### PHP-FIG Representation
 
-The Leadership Group will also be responsible for representing the League as a voting member of the [PHP-FIG](http://www.php-fig.org/). An annual vote will be held to elect a member to represent the League in the PHP-FIG for the next year. The vote will be held on the [mailing list], and anyone on the mailing list is invited to participate. The vote will be open for a period of two weeks.
+The Leadership Group will also be responsible for representing the League with a voting member of the [PHP-FIG](http://www.php-fig.org/). An annual vote will be held to elect a member to represent the League in the PHP-FIG for the next year. The vote will be held on the [mailing list], and anyone on the mailing list is invited to participate. The vote will be open for a period of two weeks.
 
 ## Joining the Leadership
 
