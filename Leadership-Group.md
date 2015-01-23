@@ -2,8 +2,6 @@ The League started as a group of friends who wanted to release code under a shar
 
 Now with over 26 packages, from 20 members spread all over the globe, some of which do not know each other personally, the need a more formal organization structure was clear. 
 
-The term "Leadership Group" was chosen over Mentors, Sponsors or Advisors. IM NOT AN ELITIST??!?!1
-
 * [Alex Bible](https://twitter.com/alexbilbie)
 * [Ben Corlett](https://twitter.com/ben_corlett)
 * [Kayla Daniels](https://twitter.com/kayladnls)
