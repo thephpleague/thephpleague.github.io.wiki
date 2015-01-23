@@ -27,4 +27,6 @@ The Leadership Group will also hold an annual vote to elect a member to represen
 
 ## Joining the Leadership
 
-Right now six seems like enough, so we aren't trying to grow the group. If one of the Leadership Group has to step down, then we'll ask around on the mailing list for anyone who feels up to the challenge and is able to make the commitment. 
+Right now six seems like enough, so we aren't trying to grow the group. If one of the Leadership Group has to step down, then we'll ask around on the [mailing list] for anyone who feels up to the challenge and is able to make the commitment. 
+
+[mailing list]: https://groups.google.com/forum/#!forum/thephpleague
