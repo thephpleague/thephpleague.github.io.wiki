@@ -21,12 +21,10 @@ The Leadership Group will be available on Twitter for Project Leads, both new an
 
 If a developer decides to bring a package to the League, a member of the Leadership Group will take responsibility for that project, and be made available to help out. They will not interfere with the Project Leads, who still get to do their thing. They're just here to help with the transition.
 
-If the maintainer of a package decides for any reason that they no longer want to maintain it, the Leadership Group will assist in finding a new maintainer, if the original owner would like to leave their package with the League. If a new owner cannot be found within a reasonable timeframe, the project will be moved to the [Cemetery], until a new Project Lead turns up, or they might decide to maintain it themselves.
+If the maintainer of a package decides for any reason that they no longer want to maintain it, the Leadership Group will assist in finding a new maintainer, if the original owner would like to leave their package with the League. If a new owner cannot be found within a reasonable timeframe, the project will be moved to the [[Cemetery]], until a new Project Lead turns up, or they might decide to maintain it themselves.
 
 The Leadership Group will also hold an annual vote to elect a member to represent The League in the FIG for the next year.
 
 ## Joining the Leadership
 
 Right now six seems like enough, so we aren't trying to grow the group. If one of the Leadership Group has to step down, then we'll ask around on the mailing list for anyone who feels up to the challenge and is able to make the commitment. 
-
-[Cemetery]: ERM
