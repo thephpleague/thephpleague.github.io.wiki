@@ -23,7 +23,9 @@ If a developer decides to bring a package to the League, a member of the Leaders
 
 If the maintainer of a package decides for any reason that they no longer want to maintain it, the Leadership Group will assist in finding a new maintainer, if the original owner would like to leave their package with the League. If a new owner cannot be found within a reasonable timeframe, the project will be moved to the [[Cemetery]], until a new Project Lead turns up, or they might decide to maintain it themselves.
 
-The Leadership Group will also hold an annual vote to elect a member to represent The League in the FIG for the next year.
+### PHP-FIG Representation
+
+The Leadership Group will also be responsible for representing the League as a voting member of the [PHP-FIG](http://www.php-fig.org/). An annual vote will be held to elect a member to represent the League in the PHP-FIG for the next year. The vote will be held on the [mailing list], and anyone on the mailing list is invited to participate. The vote will be open for a period of two weeks.
 
 ## Joining the Leadership
 
