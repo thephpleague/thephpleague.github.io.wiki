@@ -1,5 +1,3 @@
-## Package Submission
-
 Since The League began in 2013, the number of developers that have wanted to join has rocketed up. This was unexpected and super flattering. Developers wanting to join our little group is a huge compliment and we are glad you want to play!
 
 Sadly, some of the requests to join have been a little lacking in information, so feedback and approval rates have suffered. With this document, we're hoping to both explain the process, so you're aware of how things will go, as well as provide guidelines on how to submit, and how to increase the likelihood of being accepted.
