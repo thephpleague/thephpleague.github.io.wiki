@@ -4,9 +4,11 @@ The PHP League started as a group of friends who wanted to release code under a 
 
 * [Alex Bible - @alexbilbie](https://twitter.com/alexbilbie)
 * [Ben Corlett - @ben_corlett](https://twitter.com/ben_corlett)
+* [Cees-Jan Kiewiet - @wyrihaximus](https://twitter.com/wyrihaximus)
 * [Colin O'Dell - @colinodell](https://twitter.com/colinodell)
 * [Graham Daniels - @greydnls](https://twitter.com/greydnls)
 * [Frank De Jonge - @frankdejonge](https://twitter.com/frankdejonge)
+* [Phil Bennett - @philipobenito](https://twitter.com/philipobenito)
 * [Jonathan Reinink - @reinink](https://twitter.com/reinink)
 
 ## Responsibilities
